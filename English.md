@@ -1,5 +1,5 @@
 ## General
-Android devices have limitations to play some formats e.g. `avi` by SMB protocol. This docker-container allows to repack a source file by changing media container or a codec of audio tracks. Since the video stream is untouched, a file is repacked within a couple of minutes even on weak hardware. Underhood the tool uses `ffmpeg`.
+Media players on Android devices can't play some formats e.g. `avi` or with `DTS`-audio. This docker-container allows to repack a source video file by changing media container or a codec of audio tracks. Since the video stream is untouched, a file is repacked within a couple of minutes even on weak hardware. Underhood the tool uses `ffmpeg`.
 
 ![image](https://github.com/little-brother/ffmpeg-video-repacker/assets/20204037/cc131429-2200-4301-a685-a59cd6fc72ec)<br>
 _Repack example. You can change an running command._
