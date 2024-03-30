@@ -8,7 +8,7 @@ _Repack example. You can change an running command._
 As example on Synology DSM 6.x but you can install the tool on any device with Docker. 
 
 1. Open `Package Center` and install `Docker`.
-2. Download [Releases](https://github.com/little-brother/ffmpeg-video-repacker/releases/latest)-files.
+2. Download `ffmpeg-video-repacker` from [Releases](https://github.com/little-brother/ffmpeg-video-repacker/releases/latest).
 3. In Docker open `Image` > `Add` > `Add From File`, choose `ffmpeg-video-repacker`and run container with `Advanced Settings`: on `Port Settings`-tab set `777` for `80`-port and on `Volume`-tab add your media folder with `/mnt/media` as mount path.
 4. The tool is available on `http://your-NAS-ip:777`.
 
